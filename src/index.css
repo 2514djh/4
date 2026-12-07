@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #F7F5F0;
+  color: #20201C;
+  font-family: 'Inter', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+}

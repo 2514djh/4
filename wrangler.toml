@@ -1,0 +1,16 @@
+name = "video-studio"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "dist"
+
+# 第一步（纯画布空壳）不需要任何后端/数据库，下面这些留给后续步骤：
+#
+# 第二步会加上项目保存，到时需要一个 D1 数据库：
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "video-studio-db"
+# database_id = "创建后把 D1 database id 填进来"
+#
+# 第三步接生成接口时，会用到这些环境变量（在 Cloudflare 控制台的环境变量里配置，不写进代码）：
+# WAVESPEED_API_KEY
+# TEXT_API_KEY / TEXT_API_BASE_URL
+# ACCESS_PASSWORD
